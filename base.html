@@ -1,0 +1,38 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Event Planner{% endblock %}</title>
+
+    <link rel="stylesheet" href="{% static 'planner/styles.css' %}">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a href="{% url 'inicio' %}">Inicio</a> |
+        <a href="{% url 'graduacion' %}">Graduación</a> |
+        <a href="{% url 'cumpleaños' %}">Cumpleaños</a> |
+        <a href="{% url 'boda' %}">Boda</a> |
+        <a href="{% url 'bautizo' %}">Bautizo</a> |
+        <a href="{% url 'babyshower' %}">Baby Shower</a> |
+        <a href="{% url 'aniversario' %}">Aniversario</a>
+    </nav>
+</header>
+
+<hr>
+
+<main>
+    {% block content %}
+    {% endblock %}
+</main>
+
+<hr>
+
+<footer>
+    <p>© 2026 Event Planner</p>
+</footer>
+
+</body>
+</html>

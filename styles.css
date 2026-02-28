@@ -1,0 +1,295 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #283eaf;
+    padding: 15px 30px;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+header .logo a {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+header nav a:hover, header nav a.active {
+    background: rgba(255,255,255,0.2);
+    transform: scale(1.05);
+}
+
+/* Carrito */
+.carrito {
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+}
+
+.carrito span {
+    margin-left: 5px;
+}
+
+.carrito button.vaciar-btn {
+    margin-left: 10px;
+    padding: 5px 10px;
+    background: #ff5252;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.carrito button.vaciar-btn:hover {
+    background: #d50000;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #607d8b, #455a64);
+    color: white;
+    overflow: hidden;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    animation: fadeInDown 1s ease forwards;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    animation: fadeInUp 1s ease forwards;
+    animation-delay: 0.3s;
+    opacity: 0;
+}
+
+/* Animaciones */
+@keyframes fadeInDown {
+    from {opacity: 0; transform: translateY(-50px);}
+    to {opacity:1; transform: translateY(0);}
+}
+
+@keyframes fadeInUp {
+    from {opacity: 0; transform: translateY(50px);}
+    to {opacity:1; transform: translateY(0);}
+}
+
+/* Sección de eventos */
+.eventos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 50px 20px;
+}
+
+.evento-card {
+    background: white;
+    width: 300px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.5s, box-shadow 0.5s;
+    opacity: 0;
+    transform: translateY(50px);
+    animation: appearCard 0.8s forwards;
+}
+
+.evento-card:nth-child(1) {animation-delay: 0.1s;}
+.evento-card:nth-child(2) {animation-delay: 0.2s;}
+.evento-card:nth-child(3) {animation-delay: 0.3s;}
+.evento-card:nth-child(4) {animation-delay: 0.4s;}
+.evento-card:nth-child(5) {animation-delay: 0.5s;}
+.evento-card:nth-child(6) {animation-delay: 0.6s;}
+
+@keyframes appearCard {
+    to {opacity: 1; transform: translateY(0);}
+}
+
+.evento-card:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+    background: #fefefe;
+}
+
+.evento-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.evento-card:hover img {
+    transform: scale(1.1);
+}
+
+.evento-card h2 {
+    margin: 15px 0 10px 0;
+    color: #283eaf;
+}
+
+.evento-card p {
+    padding: 0 15px;
+    margin-bottom: 10px;
+}
+
+.evento-card .precio {
+    font-weight: bold;
+    color: #283eaf;
+    margin-bottom: 15px;
+}
+
+.evento-card .btn {
+    display: inline-block;
+    margin-bottom: 15px;
+    padding: 10px 20px;
+    background: #283eaf;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.evento-card .btn:hover {
+    background: #1a237e;
+    transform: scale(1.05);
+}
+
+/* Página de detalles */
+.detalle-evento {
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 1000px;
+    margin: 50px auto;
+    gap: 30px;
+    padding: 40px;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.detalle-evento img {
+    flex: 1 1 400px;
+    border-radius: 15px;
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.detalle-evento img:hover {
+    transform: scale(1.05);
+}
+
+.detalle-info {
+    flex: 1 1 400px;
+}
+
+.detalle-info h1 {
+    margin-bottom: 15px;
+    color: #283eaf;
+    animation: fadeInText 1s ease forwards;
+    opacity: 0;
+}
+
+.detalle-info p {
+    margin-bottom: 15px;
+    animation: fadeInText 1s ease forwards;
+    animation-delay: 0.3s;
+    opacity: 0;
+}
+
+.detalle-info .precio {
+    font-weight: bold;
+    color: #283eaf;
+    font-size: 1.2rem;
+}
+
+.detalle-info input[type="date"] {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-bottom: 10px;
+    width: 100%;
+    transition: border 0.3s;
+}
+
+.detalle-info input[type="date"]:focus {
+    border-color: #283eaf;
+}
+
+.detalle-info button {
+    display: block;
+    padding: 10px 20px;
+    background: #283eaf;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-bottom: 10px;
+}
+
+.detalle-info button:hover {
+    background: #1a237e;
+    transform: scale(1.05);
+}
+
+.detalle-info #mensaje {
+    margin-top: 10px;
+}
+
+@keyframes fadeInText {
+    to {opacity:1;}
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #283eaf;
+    color: white;
+}
+
+/* Responsive */
+@media(max-width: 768px){
+    .eventos {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .detalle-evento {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .detalle-info input, .detalle-info button {
+        width: 100%;
+    }
+}

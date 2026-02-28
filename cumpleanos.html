@@ -1,0 +1,46 @@
+{% extends 'planner/base.html' %}
+{% load static %}
+
+{% block content %}
+
+<h2>Decoraciones para Cumpleaños 🎂</h2>
+
+<!-- Imagen principal -->
+<div>
+    <img src="{% static 'planner/cumpleaños.jpg' %}" 
+         alt="Cumpleaños"
+         style="width:100%; max-width:500px; border-radius:10px;">
+</div>
+
+<br>
+
+<!-- Espacios para futuras imágenes -->
+<div>
+    <img src="{% static 'planner/img/imagen1.jpg' %}" style="width:200px;">
+    <img src="{% static 'planner/img/imagen2.jpg' %}" style="width:200px;">
+    <img src="{% static 'planner/img/imagen3.jpg' %}" style="width:200px;">
+</div>
+
+<hr>
+
+<div>
+    <h4>Paquete Básico</h4>
+    <p>Decoración sencilla con globos</p>
+    <p>$2000</p>
+    <a href="{% url 'agregar_carrito' 'Paquete_cumpleanos_Basico' 2000 %}">
+        <button>Agregar al carrito</button>
+    </a>
+</div>
+
+<hr>
+
+<div>
+    <h4>Paquete Premium</h4>
+    <p>Decoración temática completa</p>
+    <p>$4000</p>
+    <a href="{% url 'agregar_carrito' 'Paquete_cumpleanos_Premium' 4000 %}">
+        <button>Agregar al carrito</button>
+    </a>
+</div>
+
+{% endblock %}

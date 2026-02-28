@@ -1,0 +1,44 @@
+{% extends 'planner/base.html' %}
+{% load static %}
+
+{% block content %}
+
+<h2>Decoraciones para Bautizo 👶</h2>
+
+<div>
+    <img src="{% static 'planner/bautizo.jpg' %}" 
+         alt="Bautizo"
+         style="width:100%; max-width:500px; border-radius:10px;">
+</div>
+
+<br>
+
+<div>
+    <img src="{% static 'planner/img/imagen1.jpg' %}" style="width:200px;">
+    <img src="{% static 'planner/img/imagen2.jpg' %}" style="width:200px;">
+    <img src="{% static 'planner/img/imagen3.jpg' %}" style="width:200px;">
+</div>
+
+<hr>
+
+<div>
+    <h4>Paquete Básico</h4>
+    <p>Decoración sencilla en tonos pastel</p>
+    <p>$2500</p>
+    <a href="{% url 'agregar_carrito' 'Paquete_Bautizo_Basico' 2500 %}">
+        <button>Agregar al carrito</button>
+    </a>
+</div>
+
+<hr>
+
+<div>
+    <h4>Paquete Premium</h4>
+    <p>Decoración completa personalizada</p>
+    <p>$4500</p>
+    <a href="{% url 'agregar_carrito' 'Paquete_Bautizo_Premium' 4500 %}">
+        <button>Agregar al carrito</button>
+    </a>
+</div>
+
+{% endblock %}

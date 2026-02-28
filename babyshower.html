@@ -1,0 +1,44 @@
+{% extends 'planner/base.html' %}
+{% load static %}
+
+{% block content %}
+
+<h2>Decoraciones para Baby Shower 🍼</h2>
+
+<div>
+    <img src="{% static 'planner/baby.jpg' %}" 
+         alt="Baby Shower"
+         style="width:100%; max-width:500px; border-radius:10px;">
+</div>
+
+<br>
+
+<div>
+    <img src="{% static 'planner/img/imagen1.jpg' %}" style="width:200px;">
+    <img src="{% static 'planner/img/imagen2.jpg' %}" style="width:200px;">
+    <img src="{% static 'planner/img/imagen3.jpg' %}" style="width:200px;">
+</div>
+
+<hr>
+
+<div>
+    <h4>Paquete Básico</h4>
+    <p>Decoración básica temática</p>
+    <p>$3000</p>
+    <a href="{% url 'agregar_carrito' 'Paquete_BabyShower_Basico' 3000 %}">
+        <button>Agregar al carrito</button>
+    </a>
+</div>
+
+<hr>
+
+<div>
+    <h4>Paquete Premium</h4>
+    <p>Decoración completa con mesa de dulces</p>
+    <p>$5500</p>
+    <a href="{% url 'agregar_carrito' 'Paquete_BabyShower_Premium' 5500 %}">
+        <button>Agregar al carrito</button>
+    </a>
+</div>
+
+{% endblock %}

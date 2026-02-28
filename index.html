@@ -1,0 +1,59 @@
+{% extends 'planner/base.html' %}
+{% load static %}
+
+{% block title %}Inicio{% endblock %}
+
+{% block content %}
+
+<section class="hero">
+    <h1>Haz que tu evento sea inolvidable</h1>
+    <p>Organizamos todo tipo de celebraciones con elegancia y estilo.</p>
+</section>
+
+<section class="eventos">
+
+<div class="evento-card">
+    <img src="{% static 'planner/cumpleaños.jpg' %}" alt="Cumpleaños">
+    <h2>Cumpleaños</h2>
+    <p class="precio">Desde $3,500</p>
+    <a href="{% url 'cumpleaños' %}" class="btn">Ver Detalles</a>
+</div>
+
+<div class="evento-card">
+    <img src="{% static 'planner/boda.jpeg' %}" alt="Boda">
+    <h2>Boda</h2>
+    <p class="precio">Desde $8,000</p>
+    <a href="{% url 'boda' %}" class="btn">Ver Detalles</a>
+</div>
+
+<div class="evento-card">
+    <img src="{% static 'planner/graduacion.jpg' %}" alt="Graduación">
+    <h2>Graduación</h2>
+    <p class="precio">Desde $6,000</p>
+    <a href="{% url 'graduacion' %}" class="btn">Ver Detalles</a>
+</div>
+
+<div class="evento-card">
+    <img src="{% static 'planner/bautizo.jpg' %}" alt="Bautizo">
+    <h2>Bautizo</h2>
+    <p class="precio">Desde $2,500</p>
+    <a href="{% url 'bautizo' %}" class="btn">Ver Detalles</a>
+</div>
+
+<div class="evento-card">
+    <img src="{% static 'planner/baby.jpg' %}" alt="Baby Shower">
+    <h2>Baby Shower</h2>
+    <p class="precio">Desde $2,500</p>
+    <a href="{% url 'babyshower' %}" class="btn">Ver Detalles</a>
+</div>
+
+<div class="evento-card">
+    <img src="{% static 'planner/aniversario.jpg' %}" alt="Aniversario">
+    <h2>Aniversario</h2>
+    <p class="precio">Desde $3,500</p>
+    <a href="{% url 'aniversario' %}" class="btn">Ver Detalles</a>
+</div>
+
+</section>
+
+{% endblock %}

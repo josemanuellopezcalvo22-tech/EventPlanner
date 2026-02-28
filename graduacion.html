@@ -1,0 +1,46 @@
+{% extends 'planner/base.html' %}
+{% load static %}
+
+{% block content %}
+
+<h2>Decoraciones para Graduación 🎓</h2>
+
+<!-- Imagen principal -->
+<div>
+    <img src="{% static 'planner/graduacion.jpg' %}" 
+         alt="Graduación"
+         style="width:100%; max-width:500px; border-radius:10px;">
+</div>
+
+<br>
+
+<!-- Espacios para futuras imágenes -->
+<div>
+    <img src="{% static 'planner/img/imagen1.jpg' %}" style="width:200px;">
+    <img src="{% static 'planner/img/imagen2.jpg' %}" style="width:200px;">
+    <img src="{% static 'planner/img/imagen3.jpg' %}" style="width:200px;">
+</div>
+
+<hr>
+
+<div>
+    <h4>Paquete Básico</h4>
+    <p>Incluye mesa principal decorada</p>
+    <p>$1500</p>
+    <a href="{% url 'agregar_carrito' 'Paquete_Graduacion_Basico' 1500 %}">
+        <button>Agregar al carrito</button>
+    </a>
+</div>
+
+<hr>
+
+<div>
+    <h4>Paquete Premium</h4>
+    <p>Incluye decoración completa + arco de globos</p>
+    <p>$3000</p>
+    <a href="{% url 'agregar_carrito' 'Paquete_Graduacion_Premium' 3000 %}">
+        <button>Agregar al carrito</button>
+    </a>
+</div>
+
+{% endblock %}

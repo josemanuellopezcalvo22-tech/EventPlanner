@@ -1,0 +1,44 @@
+{% extends 'planner/base.html' %}
+{% load static %}
+
+{% block content %}
+
+<h2>Decoraciones para Aniversario 🎉</h2>
+
+<div>
+    <img src="{% static 'planner/aniversario.jpg' %}" 
+         alt="Aniversario"
+         style="width:100%; max-width:500px; border-radius:10px;">
+</div>
+
+<br>
+
+<div>
+    <img src="{% static 'planner/img/imagen1.jpg' %}" style="width:200px;">
+    <img src="{% static 'planner/img/imagen2.jpg' %}" style="width:200px;">
+    <img src="{% static 'planner/img/imagen3.jpg' %}" style="width:200px;">
+</div>
+
+<hr>
+
+<div>
+    <h4>Paquete Básico</h4>
+    <p>Decoración romántica sencilla</p>
+    <p>$3500</p>
+    <a href="{% url 'agregar_carrito' 'Paquete_Aniversario_Basico' 3500 %}">
+        <button>Agregar al carrito</button>
+    </a>
+</div>
+
+<hr>
+
+<div>
+    <h4>Paquete Premium</h4>
+    <p>Decoración completa con luces y flores</p>
+    <p>$6000</p>
+    <a href="{% url 'agregar_carrito' 'Paquete_Aniversario_Premium' 6000 %}">
+        <button>Agregar al carrito</button>
+    </a>
+</div>
+
+{% endblock %}
